@@ -234,6 +234,8 @@ section.block{padding:clamp(90px,13vw,160px) 0;position:relative;overflow-x:clip
 .job .org span{color:var(--muted);font-weight:400}
 .job ul{list-style:none;display:grid;gap:10px;max-width:640px}
 .job li{position:relative;padding-left:22px;color:#BDBAB3}
+.job li a.ext{color:var(--text);border-bottom:1px solid var(--accent);transition:color .3s}
+.job li a.ext:hover{color:var(--accent)}
 .job li::before{content:"";position:absolute;left:0;top:.75em;width:10px;height:1px;background:var(--accent)}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:20px}
 .tags span{font-family:var(--mono);font-size:.7rem;padding:5px 10px;border-radius:999px;border:1px solid var(--line-2);color:var(--muted)}
@@ -278,6 +280,14 @@ section.block{padding:clamp(90px,13vw,160px) 0;position:relative;overflow-x:clip
 #projets.hscroll .projects{display:flex;gap:20px;width:max-content}
 #projets.hscroll .proj{width:clamp(340px,29vw,430px);min-height:min(54vh,440px);flex:none}
 #projets.hscroll .proj.end{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);justify-content:space-between}
+.proj.pro{background:linear-gradient(160deg,rgba(200,255,46,.07),var(--card) 45%);border-color:rgba(200,255,46,.28)}
+.proj.pro .top b{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.proj.pro .num{font-size:4.2rem}
+.proj .role-l{font-size:.86rem;color:var(--text);margin-top:12px}
+.proj .role-l span{color:var(--muted)}
+.proj .site{position:relative;z-index:1;display:inline-flex;align-items:center;gap:8px;align-self:flex-start;margin-top:18px;padding:10px 16px;border-radius:999px;background:var(--text);color:var(--bg);font-size:.82rem;font-weight:600;transition:background .3s,transform .5s var(--ease)}
+.proj .site:hover{background:var(--accent);transform:translateY(-2px)}
+.proj .site .u{font-family:var(--mono);font-weight:400;font-size:.74rem;opacity:.7}
 .proj.end{display:none}
 #projets.hscroll .proj.end{display:flex}
 .proj.end h3{font-family:var(--display);font-stretch:112%;font-size:2.2rem;font-weight:800;text-transform:uppercase;line-height:1}
@@ -416,7 +426,7 @@ section.block{padding:clamp(90px,13vw,160px) 0;position:relative;overflow-x:clip
       <div class="stat"><b>M1</b><span>SSI · ESP Dakar</span></div>
       <div class="stat"><b data-count="3">3</b><span>Stages</span></div>
       <div class="stat"><b data-count="4">4</b><span>Certifications</span></div>
-      <div class="stat"><b data-count="6">6</b><span>Projets et TP</span></div>
+      <div class="stat"><b data-count="8">8</b><span>Projets et TP</span></div>
     </div>
   </div>
   <div class="scroll-hint">défiler</div>
@@ -458,7 +468,7 @@ section.block{padding:clamp(90px,13vw,160px) 0;position:relative;overflow-x:clip
           <h3>Stagiaire développeur et sécurité</h3>
           <div class="org">Africa Global Corp <span>· Dakar</span></div>
           <ul>
-            <li>Je développe les plateformes web de l'entreprise, de la conception jusqu'à la mise en ligne.</li>
+            <li>J'ai développé et mis en ligne les sites d'<a class="ext" href="https://africaglobalcorp.com/" target="_blank" rel="noopener">Africa Global Corp</a> et de <a class="ext" href="https://canexcorp.net/" target="_blank" rel="noopener">CANEX</a>, de la conception jusqu'à la mise en ligne.</li>
             <li>Je m'occupe de leur sécurité : gestion des accès, protection des données, développement sécurisé.</li>
             <li>J'assure le suivi et la maintenance des applications en production.</li>
           </ul>
@@ -530,9 +540,25 @@ section.block{padding:clamp(90px,13vw,160px) 0;position:relative;overflow-x:clip
   <div class="wrap">
     <div class="head-row">
       <div><div class="label"><b>04</b> Réalisations</div><h2 class="h2 split-w">Projets</h2></div>
-      <div class="h-meta"><b id="h-count">01</b><span class="track-bar"><i></i></span><span>06</span></div>
+      <div class="h-meta"><b id="h-count">01</b><span class="track-bar"><i></i></span><span>08</span></div>
     </div>
     <div class="projects">
+      <article class="proj pro">
+        <div class="top"><b>En production</b><span>Stage · AGC</span></div>
+        <div class="num">AGC</div>
+        <h3>Site d'Africa Global Corp</h3>
+        <p>Site institutionnel du groupe : ses six pôles d'activité (Digital, Consulting, Capital, Communication, Academy, Lifestyle), ses références et le mot du Président.</p>
+        <p class="role-l"><span>Mon rôle :</span> développement, mise en ligne et sécurité du site.</p>
+        <a class="site" href="https://africaglobalcorp.com/" target="_blank" rel="noopener" data-cursor="Ouvrir">Voir le site <span class="u">africaglobalcorp.com ↗</span></a>
+      </article>
+      <article class="proj pro">
+        <div class="top"><b>En production</b><span>Stage · CANEX</span></div>
+        <div class="num">CNX</div>
+        <h3>Site de CANEX Holding</h3>
+        <p>Site du groupe de BTP CANEX : ses cinq filiales, la carte de ses chantiers au Sénégal et en Guinée, ses réalisations et ses actualités.</p>
+        <p class="role-l"><span>Mon rôle :</span> développement, mise en ligne et sécurité du site.</p>
+        <a class="site" href="https://canexcorp.net/" target="_blank" rel="noopener" data-cursor="Ouvrir">Voir le site <span class="u">canexcorp.net ↗</span></a>
+      </article>
       <article class="proj sec">
         <div class="top"><b>Projet</b><span>Linux · ESP</span></div>
         <div class="num">01</div>
@@ -1013,7 +1039,7 @@ if (motion) {
     const dist = () => Math.max(0, track.scrollWidth - (innerWidth - $('.wrap', sec).getBoundingClientRect().left) + 40);
     const hT = G.to(track, { x: () => -dist(), ease: 'none', scrollTrigger: {
       trigger: sec, start: 'top top', end: () => '+=' + dist(), pin: true, scrub: 1.2, invalidateOnRefresh: true, anticipatePin: 1,
-      onUpdate: s => { bar.style.transform = `scaleX(${s.progress})`; count.textContent = String(Math.min(6, 1 + Math.floor(s.progress * 6))).padStart(2, '0'); }
+      onUpdate: s => { bar.style.transform = `scaleX(${s.progress})`; count.textContent = String(Math.min(8, 1 + Math.floor(s.progress * 8))).padStart(2, '0'); }
     } });
     cards.forEach(c => {
       const n = $('.num', c);
